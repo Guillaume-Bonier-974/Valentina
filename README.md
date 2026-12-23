@@ -65,8 +65,8 @@ Recharger la page remet tout à zéro.
 
 ## Ce que la démo ne montre pas
 
-L'import de fichiers et le dépôt de documents sont coupés dans le navigateur. L'écoute au micro, l'IA locale et Vale n'existent que
-dans l'app Mac : ici, la conversation est jouée d'avance.
+L'import de fichiers et le dépôt de documents sont coupés dans le navigateur. L'écoute au micro et l'IA locale n'existent que dans
+l'app Mac : ici, la conversation est jouée d'avance. Vale, grisée dans la barre latérale, arrive bientôt.
 
 ## Sous le capot
 
